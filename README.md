@@ -4,6 +4,10 @@
 
 ## 下载
 
+[下载 v1.2.4 完整包、升级包和校验值](https://github.com/Amugulen/SAN14CE-VAN/releases/tag/v1.2.4)
+
+预发布版 v1.2.4 修正较深目录下共享剧本保存失败。31 组离线回归通过，实际 VAN 和游戏界面仍待验收。
+
 [下载 v1.2.3 完整包、升级包和校验值](https://github.com/Amugulen/SAN14CE-VAN/releases/tag/v1.2.3)
 
 - 完整包：解压后运行“启动修改器.exe”。
